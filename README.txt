@@ -1,0 +1,1 @@
+BIZNES PRO V2\n\nZIPni chiqaring. index.html va logo.svg bir papkada tursin. index.html faylini ikki marta bosing. Menyudan bo‘lim tanlanganda menyu avtomatik yopiladi. Brauzer tabida logo ko‘rinadi.\n
